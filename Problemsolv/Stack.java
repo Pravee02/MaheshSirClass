@@ -8,7 +8,7 @@ int top;
     {
         this.size = size; 
         array = new int[size];
-        top = -1;
+        top = -1; 
     }
 
     public  void push(int value)
